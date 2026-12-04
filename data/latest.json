@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03T14:27:53+00:00",
+  "updated_at": "2026-12-04T13:33:41+00:00",
   "source_count": 18,
   "sources": [
     {
       "id": "source_01",
       "name": "Associated Builders and Contractors",
       "url": "https://www.abc.org/",
-      "checked": "2026-12-03T14:27:51+00:00",
+      "checked": "2026-12-04T13:33:38+00:00",
       "status": "no_articles",
       "count": 0,
       "detail": "Public page accessible; no matching article links found"
@@ -16,16 +16,16 @@
       "id": "source_02",
       "name": "Construction Executive",
       "url": "https://constructionexec.com/",
-      "checked": "2026-12-03T14:27:51+00:00",
-      "status": "blocked",
-      "count": 0,
-      "detail": "robots access denied"
+      "checked": "2026-12-04T13:33:38+00:00",
+      "status": "ok",
+      "count": 20,
+      "detail": "Public landing-page links found; content and numeric claims not validated"
     },
     {
       "id": "source_03",
       "name": "Dodge Construction Network — news",
       "url": "https://www.construction.com/construction-news/",
-      "checked": "2026-12-03T14:27:51+00:00",
+      "checked": "2026-12-04T13:33:38+00:00",
       "status": "ok",
       "count": 11,
       "detail": "Public landing-page links found; content and numeric claims not validated"
@@ -34,7 +34,7 @@
       "id": "source_04",
       "name": "Construction Analytics — Ed Zarenski",
       "url": "https://edzarenski.com/",
-      "checked": "2026-12-03T14:27:51+00:00",
+      "checked": "2026-12-04T13:33:38+00:00",
       "status": "ok",
       "count": 20,
       "detail": "Public landing-page links found; content and numeric claims not validated"
@@ -43,7 +43,7 @@
       "id": "source_05",
       "name": "American Institute of Architects — resource center",
       "url": "https://www.aia.org/resource-center",
-      "checked": "2026-12-03T14:27:51+00:00",
+      "checked": "2026-12-04T13:33:39+00:00",
       "status": "ok",
       "count": 2,
       "detail": "Public landing-page links found; content and numeric claims not validated"
@@ -52,7 +52,7 @@
       "id": "source_06",
       "name": "Buildern — resources",
       "url": "https://buildern.com/resources/blog/",
-      "checked": "2026-12-03T14:27:52+00:00",
+      "checked": "2026-12-04T13:33:39+00:00",
       "status": "ok",
       "count": 7,
       "detail": "Public landing-page links found; content and numeric claims not validated"
@@ -61,7 +61,7 @@
       "id": "source_07",
       "name": "S&P Global — construction and infrastructure forecasts",
       "url": "https://www.spglobal.com/market-intelligence/en/solutions/products/us-construction-infrastructure-state-metro-trends-forecasts",
-      "checked": "2026-12-03T14:27:52+00:00",
+      "checked": "2026-12-04T13:33:39+00:00",
       "status": "blocked",
       "count": 0,
       "detail": "robots access denied"
@@ -70,7 +70,7 @@
       "id": "source_08",
       "name": "S&P Global — economy insights",
       "url": "https://www.spglobal.com/en/research-insights/market-insights/economy",
-      "checked": "2026-12-03T14:27:52+00:00",
+      "checked": "2026-12-04T13:33:39+00:00",
       "status": "blocked",
       "count": 0,
       "detail": "robots access denied"
@@ -79,7 +79,7 @@
       "id": "source_09",
       "name": "FMI — construction outlook",
       "url": "https://fmicorp.com/insights/construction-outlook",
-      "checked": "2026-12-03T14:27:52+00:00",
+      "checked": "2026-12-04T13:33:39+00:00",
       "status": "ok",
       "count": 1,
       "detail": "Public landing-page links found; content and numeric claims not validated"
@@ -88,7 +88,7 @@
       "id": "source_10",
       "name": "Deltek — business insights",
       "url": "https://www.deltek.com/en/blog/business-insights",
-      "checked": "2026-12-03T14:27:52+00:00",
+      "checked": "2026-12-04T13:33:39+00:00",
       "status": "ok",
       "count": 2,
       "detail": "Public landing-page links found; content and numeric claims not validated"
@@ -97,7 +97,7 @@
       "id": "source_11",
       "name": "Cumming Group — construction volume",
       "url": "https://insights.cumming-group.com/construction-volume/",
-      "checked": "2026-12-03T14:27:52+00:00",
+      "checked": "2026-12-04T13:33:39+00:00",
       "status": "unavailable",
       "count": 0,
       "detail": "SSLError"
@@ -106,7 +106,7 @@
       "id": "source_12",
       "name": "U.S. Census — C30 construction spending",
       "url": "https://www.census.gov/construction/c30/c30index.html",
-      "checked": "2026-12-03T14:27:52+00:00",
+      "checked": "2026-12-04T13:33:40+00:00",
       "status": "ok",
       "count": 5,
       "detail": "Public landing-page links found; content and numeric claims not validated"
@@ -115,7 +115,7 @@
       "id": "source_13",
       "name": "ConstructConnect — news",
       "url": "https://news.constructconnect.com",
-      "checked": "2026-12-03T14:27:52+00:00",
+      "checked": "2026-12-04T13:33:40+00:00",
       "status": "ok",
       "count": 20,
       "detail": "Public landing-page links found; content and numeric claims not validated"
@@ -124,16 +124,16 @@
       "id": "source_14",
       "name": "ConstructConnect — economics",
       "url": "https://www.constructconnect.com/resources/economics",
-      "checked": "2026-12-03T14:27:52+00:00",
+      "checked": "2026-12-04T13:33:40+00:00",
       "status": "ok",
-      "count": 5,
+      "count": 6,
       "detail": "Public landing-page links found; content and numeric claims not validated"
     },
     {
       "id": "source_15",
       "name": "ConstructConnect — economy news",
       "url": "https://news.constructconnect.com/economy",
-      "checked": "2026-12-03T14:27:52+00:00",
+      "checked": "2026-12-04T13:33:40+00:00",
       "status": "ok",
       "count": 20,
       "detail": "Public landing-page links found; content and numeric claims not validated"
@@ -142,7 +142,7 @@
       "id": "source_16",
       "name": "BLS — input to industry PPI series",
       "url": "https://www.bls.gov/respondents/ppi/bls-satellite-input-to-industry-series.htm",
-      "checked": "2026-12-03T14:27:52+00:00",
+      "checked": "2026-12-04T13:33:40+00:00",
       "status": "blocked",
       "count": 0,
       "detail": "robots access denied"
@@ -151,7 +151,7 @@
       "id": "source_17",
       "name": "ABC — construction backlog news releases",
       "url": "https://www.abc.org/News-Media/News-Releases?Category=construction-backlog-indicator",
-      "checked": "2026-12-03T14:27:52+00:00",
+      "checked": "2026-12-04T13:33:40+00:00",
       "status": "no_articles",
       "count": 0,
       "detail": "Public page accessible; no matching article links found"
@@ -160,7 +160,7 @@
       "id": "source_18",
       "name": "Dodge — Momentum Index articles",
       "url": "https://www.construction.com/construction-news/",
-      "checked": "2026-12-03T14:27:53+00:00",
+      "checked": "2026-12-04T13:33:40+00:00",
       "status": "ok",
       "count": 11,
       "detail": "Public landing-page links found; content and numeric claims not validated"
@@ -168,14 +168,44 @@
   ],
   "articles": [
     {
+      "title": "Strong Crews Start With Strong Conversations: Why Mental Health Belongs in Every Construction Safety Plan",
+      "url": "https://constructionexec.com/article/strong-crews-start-with-strong-conversations-why-mental-health-belongs-in-every-construction-safety-plan",
+      "published": "2026-12-01",
+      "source_id": "source_02",
+      "source_name": "Construction Executive",
+      "origin_url": "https://constructionexec.com/",
+      "discovered": "2026-12-04T13:33:39+00:00",
+      "first_seen": "2026-12-02T14:25:27+00:00"
+    },
+    {
+      "title": "A Lover and a Fighter: Former UFC Athlete Advocates for Men’s Mental Health Support in Construction",
+      "url": "https://constructionexec.com/article/a-lover-and-a-fighter-former-ufc-athlete-advocates-for-mens-mental-health-support-in-construction",
+      "published": "2026-12-01",
+      "source_id": "source_02",
+      "source_name": "Construction Executive",
+      "origin_url": "https://constructionexec.com/",
+      "discovered": "2026-12-04T13:33:39+00:00",
+      "first_seen": "2026-12-02T14:25:27+00:00"
+    },
+    {
       "title": "How to Evaluate Construction Law Firms",
       "url": "https://constructionexec.com/article/how-to-evaluate-construction-law-firms",
       "published": "2026-11-24",
       "source_id": "source_02",
       "source_name": "Construction Executive",
       "origin_url": "https://constructionexec.com/",
-      "discovered": "2026-12-02T14:25:27+00:00",
+      "discovered": "2026-12-04T13:33:39+00:00",
       "first_seen": "2026-11-25T13:35:52+00:00"
+    },
+    {
+      "title": "Construction Executive",
+      "url": "https://constructionexec.com/article/author/reach",
+      "published": "2026-11-24",
+      "source_id": "source_02",
+      "source_name": "Construction Executive",
+      "origin_url": "https://constructionexec.com/",
+      "discovered": "2026-12-04T13:33:39+00:00",
+      "first_seen": "2026-11-20T13:25:52+00:00"
     },
     {
       "title": "What Construction Firms Need to Know to Succeed During the Data Center Construction Boom",
@@ -184,17 +214,7 @@
       "source_id": "source_02",
       "source_name": "Construction Executive",
       "origin_url": "https://constructionexec.com/",
-      "discovered": "2026-12-02T14:25:27+00:00",
-      "first_seen": "2026-11-20T13:25:52+00:00"
-    },
-    {
-      "title": "Construction Executive",
-      "url": "https://constructionexec.com/article/author/reach",
-      "published": "2026-11-18",
-      "source_id": "source_02",
-      "source_name": "Construction Executive",
-      "origin_url": "https://constructionexec.com/",
-      "discovered": "2026-12-02T14:25:27+00:00",
+      "discovered": "2026-12-04T13:33:39+00:00",
       "first_seen": "2026-11-20T13:25:52+00:00"
     },
     {
@@ -204,7 +224,7 @@
       "source_id": "source_02",
       "source_name": "Construction Executive",
       "origin_url": "https://constructionexec.com/",
-      "discovered": "2026-12-02T14:25:27+00:00",
+      "discovered": "2026-12-04T13:33:39+00:00",
       "first_seen": "2026-11-18T13:26:48+00:00"
     },
     {
@@ -214,7 +234,7 @@
       "source_id": "source_02",
       "source_name": "Construction Executive",
       "origin_url": "https://constructionexec.com/",
-      "discovered": "2026-12-02T14:25:27+00:00",
+      "discovered": "2026-12-04T13:33:39+00:00",
       "first_seen": "2026-11-13T22:49:50+00:00"
     },
     {
@@ -234,7 +254,7 @@
       "source_id": "source_02",
       "source_name": "Construction Executive",
       "origin_url": "https://constructionexec.com/",
-      "discovered": "2026-12-02T14:25:27+00:00",
+      "discovered": "2026-12-04T13:33:39+00:00",
       "first_seen": "2026-11-13T22:49:50+00:00"
     },
     {
@@ -264,7 +284,7 @@
       "source_id": "source_02",
       "source_name": "Construction Executive",
       "origin_url": "https://constructionexec.com/",
-      "discovered": "2026-12-02T14:25:27+00:00",
+      "discovered": "2026-12-04T13:33:39+00:00",
       "first_seen": "2026-11-13T22:49:50+00:00"
     },
     {
@@ -304,8 +324,108 @@
       "source_id": "source_15",
       "source_name": "ConstructConnect — economy news",
       "origin_url": "https://news.constructconnect.com/economy",
-      "discovered": "2026-12-03T14:27:53+00:00",
+      "discovered": "2026-12-04T13:33:40+00:00",
       "first_seen": "2026-11-12T00:00:00+00:00"
+    },
+    {
+      "title": "Congress Passes Energy Bill, Here’s What it Means for Construction",
+      "url": "https://news.constructconnect.com/congress-passes-energy-bill-heres-what-it-means-for-construction",
+      "published": null,
+      "source_id": "source_14",
+      "source_name": "ConstructConnect — economics",
+      "origin_url": "https://www.constructconnect.com/resources/economics",
+      "discovered": "2026-12-04T13:33:40+00:00",
+      "first_seen": "2026-12-04T13:33:40+00:00"
+    },
+    {
+      "title": "Construction’s Labor Squeeze: The Self-Employed, Not Payrolls, Are Leaving",
+      "url": "https://news.constructconnect.com/constructions-labor-squeeze-the-self-employed-not-payrolls-are-leaving",
+      "published": null,
+      "source_id": "source_14",
+      "source_name": "ConstructConnect — economics",
+      "origin_url": "https://www.constructconnect.com/resources/economics",
+      "discovered": "2026-12-04T13:33:40+00:00",
+      "first_seen": "2026-12-04T13:33:40+00:00"
+    },
+    {
+      "title": "December 2026 Data Center Report: Construction Starts Hit Monthly Record High, Reach 28% of US Nonresidential Building",
+      "url": "https://news.constructconnect.com/december-2026-data-center-report-construction-starts-hit-monthly-record-high-reach-28-of-us-nonresidential-building",
+      "published": null,
+      "source_id": "source_14",
+      "source_name": "ConstructConnect — economics",
+      "origin_url": "https://www.constructconnect.com/resources/economics",
+      "discovered": "2026-12-04T13:33:40+00:00",
+      "first_seen": "2026-12-04T13:33:40+00:00"
+    },
+    {
+      "title": "The Builder’s Risk Insurance Market Has Softened",
+      "url": "https://constructionexec.com/article/the-builders-risk-insurance-market-has-softened",
+      "published": null,
+      "source_id": "source_02",
+      "source_name": "Construction Executive",
+      "origin_url": "https://constructionexec.com/",
+      "discovered": "2026-12-04T13:33:39+00:00",
+      "first_seen": "2026-12-04T13:33:39+00:00"
+    },
+    {
+      "title": "How ERP and Automation Systems Support Construction Accounting",
+      "url": "https://constructionexec.com/article/how-erp-and-automation-systems-support-construction-accounting",
+      "published": null,
+      "source_id": "source_02",
+      "source_name": "Construction Executive",
+      "origin_url": "https://constructionexec.com/",
+      "discovered": "2026-12-04T13:33:39+00:00",
+      "first_seen": "2026-12-04T13:33:39+00:00"
+    },
+    {
+      "title": "Beyond the Infrastructure Boom: How Heavy Lifting Is Solving U.S. Construction Bottlenecks",
+      "url": "https://constructionexec.com/article/beyond-the-infrastructure-boom-how-heavy-lifting-is-solving-u-s-construction-bottlenecks",
+      "published": null,
+      "source_id": "source_02",
+      "source_name": "Construction Executive",
+      "origin_url": "https://constructionexec.com/",
+      "discovered": "2026-12-04T13:33:39+00:00",
+      "first_seen": "2026-12-04T13:33:39+00:00"
+    },
+    {
+      "title": "Construction Labor Market Churn Accelerated in October",
+      "url": "https://constructionexec.com/article/construction-labor-market-churn-accelerated-in-october",
+      "published": null,
+      "source_id": "source_02",
+      "source_name": "Construction Executive",
+      "origin_url": "https://constructionexec.com/",
+      "discovered": "2026-12-04T13:33:39+00:00",
+      "first_seen": "2026-12-04T13:33:39+00:00"
+    },
+    {
+      "title": "Construction Briefs Dec 2026",
+      "url": "https://edzarenski.com/2026/12/03/construction-briefs-dec-2026",
+      "published": null,
+      "source_id": "source_04",
+      "source_name": "Construction Analytics — Ed Zarenski",
+      "origin_url": "https://edzarenski.com/",
+      "discovered": "2026-12-04T13:33:39+00:00",
+      "first_seen": "2026-12-04T13:33:39+00:00"
+    },
+    {
+      "title": "Share on Bluesky (Opens in new window) Bluesky",
+      "url": "https://edzarenski.com/2026/12/03/construction-briefs-dec-2026?share=bluesky",
+      "published": null,
+      "source_id": "source_04",
+      "source_name": "Construction Analytics — Ed Zarenski",
+      "origin_url": "https://edzarenski.com/",
+      "discovered": "2026-12-04T13:33:39+00:00",
+      "first_seen": "2026-12-04T13:33:39+00:00"
+    },
+    {
+      "title": "Print (Opens in new window) Print",
+      "url": "https://edzarenski.com/2026/12/03/construction-briefs-dec-2026?share=print",
+      "published": null,
+      "source_id": "source_04",
+      "source_name": "Construction Analytics — Ed Zarenski",
+      "origin_url": "https://edzarenski.com/",
+      "discovered": "2026-12-04T13:33:39+00:00",
+      "first_seen": "2026-12-04T13:33:39+00:00"
     },
     {
       "title": "Construction Employment: Nonresidential Hiring at Record High, Residential Trades Shed Jobs",
@@ -314,7 +434,7 @@
       "source_id": "source_14",
       "source_name": "ConstructConnect — economics",
       "origin_url": "https://www.constructconnect.com/resources/economics",
-      "discovered": "2026-12-03T14:27:52+00:00",
+      "discovered": "2026-12-04T13:33:40+00:00",
       "first_seen": "2026-12-03T14:27:53+00:00"
     },
     {
@@ -324,17 +444,17 @@
       "source_id": "source_15",
       "source_name": "ConstructConnect — economy news",
       "origin_url": "https://news.constructconnect.com/economy",
-      "discovered": "2026-12-03T14:27:53+00:00",
+      "discovered": "2026-12-04T13:33:40+00:00",
       "first_seen": "2026-12-02T14:25:28+00:00"
     },
     {
       "title": "Navy Names Nine Contractors for Up to $4B in Shipyard Work",
       "url": "https://news.constructconnect.com/navy-names-nine-contractors-for-up-to-4-billion-in-shipyard-work",
       "published": null,
-      "source_id": "source_14",
-      "source_name": "ConstructConnect — economics",
-      "origin_url": "https://www.constructconnect.com/resources/economics",
-      "discovered": "2026-12-03T14:27:52+00:00",
+      "source_id": "source_13",
+      "source_name": "ConstructConnect — news",
+      "origin_url": "https://news.constructconnect.com",
+      "discovered": "2026-12-04T13:33:40+00:00",
       "first_seen": "2026-12-02T14:25:28+00:00"
     },
     {
@@ -344,7 +464,7 @@
       "source_id": "source_14",
       "source_name": "ConstructConnect — economics",
       "origin_url": "https://www.constructconnect.com/resources/economics",
-      "discovered": "2026-12-03T14:27:52+00:00",
+      "discovered": "2026-12-04T13:33:40+00:00",
       "first_seen": "2026-12-02T14:25:28+00:00"
     },
     {
@@ -354,7 +474,7 @@
       "source_id": "source_02",
       "source_name": "Construction Executive",
       "origin_url": "https://constructionexec.com/",
-      "discovered": "2026-12-02T14:25:27+00:00",
+      "discovered": "2026-12-04T13:33:39+00:00",
       "first_seen": "2026-12-02T14:25:27+00:00"
     },
     {
@@ -364,27 +484,7 @@
       "source_id": "source_02",
       "source_name": "Construction Executive",
       "origin_url": "https://constructionexec.com/",
-      "discovered": "2026-12-02T14:25:27+00:00",
-      "first_seen": "2026-12-02T14:25:27+00:00"
-    },
-    {
-      "title": "Strong Crews Start With Strong Conversations: Why Mental Health Belongs in Every Construction Safety Plan",
-      "url": "https://constructionexec.com/article/strong-crews-start-with-strong-conversations-why-mental-health-belongs-in-every-construction-safety-plan",
-      "published": null,
-      "source_id": "source_02",
-      "source_name": "Construction Executive",
-      "origin_url": "https://constructionexec.com/",
-      "discovered": "2026-12-02T14:25:27+00:00",
-      "first_seen": "2026-12-02T14:25:27+00:00"
-    },
-    {
-      "title": "A Lover and a Fighter: Former UFC Athlete Advocates for Men’s Mental Health Support in Construction",
-      "url": "https://constructionexec.com/article/a-lover-and-a-fighter-former-ufc-athlete-advocates-for-mens-mental-health-support-in-construction",
-      "published": null,
-      "source_id": "source_02",
-      "source_name": "Construction Executive",
-      "origin_url": "https://constructionexec.com/",
-      "discovered": "2026-12-02T14:25:27+00:00",
+      "discovered": "2026-12-04T13:33:39+00:00",
       "first_seen": "2026-12-02T14:25:27+00:00"
     },
     {
@@ -394,7 +494,7 @@
       "source_id": "source_13",
       "source_name": "ConstructConnect — news",
       "origin_url": "https://news.constructconnect.com",
-      "discovered": "2026-12-03T14:27:53+00:00",
+      "discovered": "2026-12-04T13:33:40+00:00",
       "first_seen": "2026-12-01T14:19:01+00:00"
     },
     {
@@ -404,7 +504,7 @@
       "source_id": "source_13",
       "source_name": "ConstructConnect — news",
       "origin_url": "https://news.constructconnect.com",
-      "discovered": "2026-12-03T14:27:53+00:00",
+      "discovered": "2026-12-04T13:33:40+00:00",
       "first_seen": "2026-12-01T14:19:01+00:00"
     },
     {
@@ -414,7 +514,7 @@
       "source_id": "source_02",
       "source_name": "Construction Executive",
       "origin_url": "https://constructionexec.com/",
-      "discovered": "2026-12-02T14:25:27+00:00",
+      "discovered": "2026-12-04T13:33:39+00:00",
       "first_seen": "2026-11-30T13:34:18+00:00"
     },
     {
@@ -424,7 +524,7 @@
       "source_id": "source_06",
       "source_name": "Buildern — resources",
       "origin_url": "https://buildern.com/resources/blog/",
-      "discovered": "2026-12-03T14:27:52+00:00",
+      "discovered": "2026-12-04T13:33:40+00:00",
       "first_seen": "2026-11-28T13:13:16+00:00"
     },
     {
@@ -444,7 +544,7 @@
       "source_id": "source_06",
       "source_name": "Buildern — resources",
       "origin_url": "https://buildern.com/resources/blog/",
-      "discovered": "2026-12-03T14:27:52+00:00",
+      "discovered": "2026-12-04T13:33:40+00:00",
       "first_seen": "2026-11-27T13:28:49+00:00"
     },
     {
@@ -454,7 +554,7 @@
       "source_id": "source_06",
       "source_name": "Buildern — resources",
       "origin_url": "https://buildern.com/resources/blog/",
-      "discovered": "2026-12-03T14:27:52+00:00",
+      "discovered": "2026-12-04T13:33:40+00:00",
       "first_seen": "2026-11-27T13:28:49+00:00"
     },
     {
@@ -464,7 +564,7 @@
       "source_id": "source_06",
       "source_name": "Buildern — resources",
       "origin_url": "https://buildern.com/resources/blog/",
-      "discovered": "2026-12-03T14:27:52+00:00",
+      "discovered": "2026-12-04T13:33:40+00:00",
       "first_seen": "2026-11-26T13:34:01+00:00"
     },
     {
@@ -474,7 +574,7 @@
       "source_id": "source_15",
       "source_name": "ConstructConnect — economy news",
       "origin_url": "https://news.constructconnect.com/economy",
-      "discovered": "2026-12-03T14:27:53+00:00",
+      "discovered": "2026-12-04T13:33:40+00:00",
       "first_seen": "2026-11-25T13:35:50+00:00"
     },
     {
@@ -484,7 +584,7 @@
       "source_id": "source_15",
       "source_name": "ConstructConnect — economy news",
       "origin_url": "https://news.constructconnect.com/economy",
-      "discovered": "2026-12-03T14:27:53+00:00",
+      "discovered": "2026-12-04T13:33:40+00:00",
       "first_seen": "2026-11-25T13:35:50+00:00"
     },
     {
@@ -494,7 +594,7 @@
       "source_id": "source_13",
       "source_name": "ConstructConnect — news",
       "origin_url": "https://news.constructconnect.com",
-      "discovered": "2026-12-03T14:27:53+00:00",
+      "discovered": "2026-12-04T13:33:40+00:00",
       "first_seen": "2026-11-24T13:28:59+00:00"
     },
     {
@@ -504,7 +604,7 @@
       "source_id": "source_13",
       "source_name": "ConstructConnect — news",
       "origin_url": "https://news.constructconnect.com",
-      "discovered": "2026-12-03T14:27:53+00:00",
+      "discovered": "2026-12-04T13:33:40+00:00",
       "first_seen": "2026-11-24T13:28:59+00:00"
     },
     {
@@ -524,7 +624,7 @@
       "source_id": "source_13",
       "source_name": "ConstructConnect — news",
       "origin_url": "https://news.constructconnect.com",
-      "discovered": "2026-12-03T14:27:53+00:00",
+      "discovered": "2026-12-04T13:33:40+00:00",
       "first_seen": "2026-11-20T13:25:54+00:00"
     },
     {
@@ -534,7 +634,7 @@
       "source_id": "source_13",
       "source_name": "ConstructConnect — news",
       "origin_url": "https://news.constructconnect.com",
-      "discovered": "2026-12-03T14:27:53+00:00",
+      "discovered": "2026-12-04T13:33:40+00:00",
       "first_seen": "2026-11-20T13:25:54+00:00"
     },
     {
@@ -544,7 +644,7 @@
       "source_id": "source_18",
       "source_name": "Dodge — Momentum Index articles",
       "origin_url": "https://www.construction.com/construction-news/",
-      "discovered": "2026-12-03T14:27:53+00:00",
+      "discovered": "2026-12-04T13:33:41+00:00",
       "first_seen": "2026-11-20T13:25:53+00:00"
     },
     {
@@ -554,7 +654,7 @@
       "source_id": "source_10",
       "source_name": "Deltek — business insights",
       "origin_url": "https://www.deltek.com/en/blog/business-insights",
-      "discovered": "2026-12-03T14:27:52+00:00",
+      "discovered": "2026-12-04T13:33:40+00:00",
       "first_seen": "2026-11-19T13:29:27+00:00"
     },
     {
@@ -564,7 +664,7 @@
       "source_id": "source_10",
       "source_name": "Deltek — business insights",
       "origin_url": "https://www.deltek.com/en/blog/business-insights",
-      "discovered": "2026-12-03T14:27:52+00:00",
+      "discovered": "2026-12-04T13:33:40+00:00",
       "first_seen": "2026-11-19T13:29:27+00:00"
     },
     {
@@ -574,7 +674,7 @@
       "source_id": "source_13",
       "source_name": "ConstructConnect — news",
       "origin_url": "https://news.constructconnect.com",
-      "discovered": "2026-12-03T14:27:53+00:00",
+      "discovered": "2026-12-04T13:33:40+00:00",
       "first_seen": "2026-11-18T13:26:50+00:00"
     },
     {
@@ -584,7 +684,7 @@
       "source_id": "source_02",
       "source_name": "Construction Executive",
       "origin_url": "https://constructionexec.com/",
-      "discovered": "2026-12-02T14:25:27+00:00",
+      "discovered": "2026-12-04T13:33:39+00:00",
       "first_seen": "2026-11-18T13:26:48+00:00"
     },
     {
@@ -594,7 +694,7 @@
       "source_id": "source_06",
       "source_name": "Buildern — resources",
       "origin_url": "https://buildern.com/resources/blog/",
-      "discovered": "2026-12-03T14:27:52+00:00",
+      "discovered": "2026-12-04T13:33:40+00:00",
       "first_seen": "2026-11-17T13:23:01+00:00"
     },
     {
@@ -614,7 +714,7 @@
       "source_id": "source_15",
       "source_name": "ConstructConnect — economy news",
       "origin_url": "https://news.constructconnect.com/economy",
-      "discovered": "2026-12-03T14:27:53+00:00",
+      "discovered": "2026-12-04T13:33:40+00:00",
       "first_seen": "2026-11-17T13:23:01+00:00"
     },
     {
@@ -634,7 +734,7 @@
       "source_id": "source_15",
       "source_name": "ConstructConnect — economy news",
       "origin_url": "https://news.constructconnect.com/economy",
-      "discovered": "2026-12-03T14:27:53+00:00",
+      "discovered": "2026-12-04T13:33:40+00:00",
       "first_seen": "2026-11-17T13:23:01+00:00"
     },
     {
@@ -644,7 +744,7 @@
       "source_id": "source_04",
       "source_name": "Construction Analytics — Ed Zarenski",
       "origin_url": "https://edzarenski.com/",
-      "discovered": "2026-12-03T14:27:52+00:00",
+      "discovered": "2026-12-04T13:33:39+00:00",
       "first_seen": "2026-11-17T13:23:00+00:00"
     },
     {
@@ -654,7 +754,7 @@
       "source_id": "source_04",
       "source_name": "Construction Analytics — Ed Zarenski",
       "origin_url": "https://edzarenski.com/",
-      "discovered": "2026-12-03T14:27:52+00:00",
+      "discovered": "2026-12-04T13:33:39+00:00",
       "first_seen": "2026-11-17T13:23:00+00:00"
     },
     {
@@ -664,7 +764,7 @@
       "source_id": "source_04",
       "source_name": "Construction Analytics — Ed Zarenski",
       "origin_url": "https://edzarenski.com/",
-      "discovered": "2026-12-03T14:27:52+00:00",
+      "discovered": "2026-12-04T13:33:39+00:00",
       "first_seen": "2026-11-17T13:23:00+00:00"
     },
     {
@@ -684,7 +784,7 @@
       "source_id": "source_02",
       "source_name": "Construction Executive",
       "origin_url": "https://constructionexec.com/",
-      "discovered": "2026-12-02T14:25:27+00:00",
+      "discovered": "2026-12-04T13:33:39+00:00",
       "first_seen": "2026-11-13T22:49:50+00:00"
     },
     {
@@ -694,7 +794,7 @@
       "source_id": "source_02",
       "source_name": "Construction Executive",
       "origin_url": "https://constructionexec.com/",
-      "discovered": "2026-12-02T14:25:27+00:00",
+      "discovered": "2026-12-04T13:33:39+00:00",
       "first_seen": "2026-11-13T22:49:50+00:00"
     },
     {
@@ -754,7 +854,7 @@
       "source_id": "source_02",
       "source_name": "Construction Executive",
       "origin_url": "https://constructionexec.com/",
-      "discovered": "2026-12-02T14:25:27+00:00",
+      "discovered": "2026-12-04T13:33:39+00:00",
       "first_seen": "2026-11-13T22:49:50+00:00"
     },
     {
@@ -794,7 +894,7 @@
       "source_id": "source_06",
       "source_name": "Buildern — resources",
       "origin_url": "https://buildern.com/resources/blog/",
-      "discovered": "2026-12-03T14:27:52+00:00",
+      "discovered": "2026-12-04T13:33:40+00:00",
       "first_seen": "2026-11-13T18:38:01+00:00"
     },
     {
@@ -804,7 +904,7 @@
       "source_id": "source_06",
       "source_name": "Buildern — resources",
       "origin_url": "https://buildern.com/resources/blog/",
-      "discovered": "2026-12-03T14:27:52+00:00",
+      "discovered": "2026-12-04T13:33:40+00:00",
       "first_seen": "2026-11-13T18:38:01+00:00"
     },
     {
@@ -904,7 +1004,7 @@
       "source_id": "source_12",
       "source_name": "U.S. Census — C30 construction spending",
       "origin_url": "https://www.census.gov/construction/c30/c30index.html",
-      "discovered": "2026-12-03T14:27:52+00:00",
+      "discovered": "2026-12-04T13:33:41+00:00",
       "first_seen": "2026-11-13T18:38:01+00:00"
     },
     {
@@ -914,7 +1014,7 @@
       "source_id": "source_12",
       "source_name": "U.S. Census — C30 construction spending",
       "origin_url": "https://www.census.gov/construction/c30/c30index.html",
-      "discovered": "2026-12-03T14:27:52+00:00",
+      "discovered": "2026-12-04T13:33:41+00:00",
       "first_seen": "2026-11-13T18:38:01+00:00"
     },
     {
@@ -924,7 +1024,7 @@
       "source_id": "source_12",
       "source_name": "U.S. Census — C30 construction spending",
       "origin_url": "https://www.census.gov/construction/c30/c30index.html",
-      "discovered": "2026-12-03T14:27:52+00:00",
+      "discovered": "2026-12-04T13:33:41+00:00",
       "first_seen": "2026-11-13T18:38:01+00:00"
     },
     {
@@ -934,7 +1034,7 @@
       "source_id": "source_12",
       "source_name": "U.S. Census — C30 construction spending",
       "origin_url": "https://www.census.gov/construction/c30/c30index.html",
-      "discovered": "2026-12-03T14:27:52+00:00",
+      "discovered": "2026-12-04T13:33:41+00:00",
       "first_seen": "2026-11-13T18:38:01+00:00"
     },
     {
@@ -944,7 +1044,7 @@
       "source_id": "source_12",
       "source_name": "U.S. Census — C30 construction spending",
       "origin_url": "https://www.census.gov/construction/c30/c30index.html",
-      "discovered": "2026-12-03T14:27:52+00:00",
+      "discovered": "2026-12-04T13:33:41+00:00",
       "first_seen": "2026-11-13T18:38:01+00:00"
     },
     {
@@ -954,7 +1054,7 @@
       "source_id": "source_13",
       "source_name": "ConstructConnect — news",
       "origin_url": "https://news.constructconnect.com",
-      "discovered": "2026-12-03T14:27:53+00:00",
+      "discovered": "2026-12-04T13:33:40+00:00",
       "first_seen": "2026-11-13T18:38:01+00:00"
     },
     {
@@ -974,7 +1074,7 @@
       "source_id": "source_15",
       "source_name": "ConstructConnect — economy news",
       "origin_url": "https://news.constructconnect.com/economy",
-      "discovered": "2026-12-03T14:27:53+00:00",
+      "discovered": "2026-12-04T13:33:40+00:00",
       "first_seen": "2026-11-13T18:38:01+00:00"
     },
     {
@@ -994,7 +1094,7 @@
       "source_id": "source_15",
       "source_name": "ConstructConnect — economy news",
       "origin_url": "https://news.constructconnect.com/economy",
-      "discovered": "2026-12-03T14:27:53+00:00",
+      "discovered": "2026-12-04T13:33:40+00:00",
       "first_seen": "2026-11-13T18:38:01+00:00"
     },
     {
@@ -1004,7 +1104,7 @@
       "source_id": "source_13",
       "source_name": "ConstructConnect — news",
       "origin_url": "https://news.constructconnect.com",
-      "discovered": "2026-12-03T14:27:53+00:00",
+      "discovered": "2026-12-04T13:33:40+00:00",
       "first_seen": "2026-11-13T18:38:01+00:00"
     },
     {
@@ -1044,7 +1144,7 @@
       "source_id": "source_15",
       "source_name": "ConstructConnect — economy news",
       "origin_url": "https://news.constructconnect.com/economy",
-      "discovered": "2026-12-03T14:27:53+00:00",
+      "discovered": "2026-12-04T13:33:40+00:00",
       "first_seen": "2026-11-13T18:38:01+00:00"
     },
     {
@@ -1064,7 +1164,7 @@
       "source_id": "source_15",
       "source_name": "ConstructConnect — economy news",
       "origin_url": "https://news.constructconnect.com/economy",
-      "discovered": "2026-12-03T14:27:53+00:00",
+      "discovered": "2026-12-04T13:33:40+00:00",
       "first_seen": "2026-11-13T18:38:01+00:00"
     },
     {
@@ -1074,7 +1174,7 @@
       "source_id": "source_15",
       "source_name": "ConstructConnect — economy news",
       "origin_url": "https://news.constructconnect.com/economy",
-      "discovered": "2026-12-03T14:27:53+00:00",
+      "discovered": "2026-12-04T13:33:40+00:00",
       "first_seen": "2026-11-13T18:38:01+00:00"
     },
     {
@@ -1094,7 +1194,7 @@
       "source_id": "source_13",
       "source_name": "ConstructConnect — news",
       "origin_url": "https://news.constructconnect.com",
-      "discovered": "2026-11-17T13:23:01+00:00",
+      "discovered": "2026-12-04T13:33:40+00:00",
       "first_seen": "2026-11-13T18:38:01+00:00"
     },
     {
@@ -1124,7 +1224,7 @@
       "source_id": "source_15",
       "source_name": "ConstructConnect — economy news",
       "origin_url": "https://news.constructconnect.com/economy",
-      "discovered": "2026-12-03T14:27:53+00:00",
+      "discovered": "2026-12-04T13:33:40+00:00",
       "first_seen": "2026-11-13T18:38:01+00:00"
     },
     {
@@ -1144,7 +1244,7 @@
       "source_id": "source_15",
       "source_name": "ConstructConnect — economy news",
       "origin_url": "https://news.constructconnect.com/economy",
-      "discovered": "2026-12-03T14:27:53+00:00",
+      "discovered": "2026-12-04T13:33:40+00:00",
       "first_seen": "2026-11-13T18:38:01+00:00"
     },
     {
@@ -1154,7 +1254,7 @@
       "source_id": "source_14",
       "source_name": "ConstructConnect — economics",
       "origin_url": "https://www.constructconnect.com/resources/economics",
-      "discovered": "2026-12-03T14:27:52+00:00",
+      "discovered": "2026-12-04T13:33:40+00:00",
       "first_seen": "2026-11-13T18:38:01+00:00"
     },
     {
@@ -1174,7 +1274,7 @@
       "source_id": "source_15",
       "source_name": "ConstructConnect — economy news",
       "origin_url": "https://news.constructconnect.com/economy",
-      "discovered": "2026-12-03T14:27:53+00:00",
+      "discovered": "2026-12-04T13:33:40+00:00",
       "first_seen": "2026-11-13T18:38:01+00:00"
     },
     {
@@ -1184,7 +1284,7 @@
       "source_id": "source_15",
       "source_name": "ConstructConnect — economy news",
       "origin_url": "https://news.constructconnect.com/economy",
-      "discovered": "2026-12-03T14:27:53+00:00",
+      "discovered": "2026-12-04T13:33:40+00:00",
       "first_seen": "2026-11-13T18:38:01+00:00"
     },
     {
@@ -1194,7 +1294,7 @@
       "source_id": "source_15",
       "source_name": "ConstructConnect — economy news",
       "origin_url": "https://news.constructconnect.com/economy",
-      "discovered": "2026-12-03T14:27:53+00:00",
+      "discovered": "2026-12-04T13:33:40+00:00",
       "first_seen": "2026-11-13T18:38:01+00:00"
     },
     {
@@ -1204,7 +1304,7 @@
       "source_id": "source_15",
       "source_name": "ConstructConnect — economy news",
       "origin_url": "https://news.constructconnect.com/economy",
-      "discovered": "2026-12-03T14:27:53+00:00",
+      "discovered": "2026-12-04T13:33:40+00:00",
       "first_seen": "2026-11-13T18:38:01+00:00"
     },
     {
@@ -1214,7 +1314,7 @@
       "source_id": "source_15",
       "source_name": "ConstructConnect — economy news",
       "origin_url": "https://news.constructconnect.com/economy",
-      "discovered": "2026-12-03T14:27:53+00:00",
+      "discovered": "2026-12-04T13:33:40+00:00",
       "first_seen": "2026-11-13T18:38:01+00:00"
     },
     {
@@ -1224,7 +1324,7 @@
       "source_id": "source_15",
       "source_name": "ConstructConnect — economy news",
       "origin_url": "https://news.constructconnect.com/economy",
-      "discovered": "2026-12-03T14:27:53+00:00",
+      "discovered": "2026-12-04T13:33:40+00:00",
       "first_seen": "2026-11-13T18:38:01+00:00"
     },
     {
@@ -1274,7 +1374,7 @@
       "source_id": "source_15",
       "source_name": "ConstructConnect — economy news",
       "origin_url": "https://news.constructconnect.com/economy",
-      "discovered": "2026-12-03T14:27:53+00:00",
+      "discovered": "2026-12-04T13:33:40+00:00",
       "first_seen": "2026-11-13T18:38:01+00:00"
     },
     {
@@ -1294,7 +1394,7 @@
       "source_id": "source_18",
       "source_name": "Dodge — Momentum Index articles",
       "origin_url": "https://www.construction.com/construction-news/",
-      "discovered": "2026-12-03T14:27:53+00:00",
+      "discovered": "2026-12-04T13:33:41+00:00",
       "first_seen": "2026-11-13T18:38:00+00:00"
     },
     {
@@ -1304,7 +1404,7 @@
       "source_id": "source_18",
       "source_name": "Dodge — Momentum Index articles",
       "origin_url": "https://www.construction.com/construction-news/",
-      "discovered": "2026-12-03T14:27:53+00:00",
+      "discovered": "2026-12-04T13:33:41+00:00",
       "first_seen": "2026-11-13T18:38:00+00:00"
     },
     {
@@ -1314,7 +1414,7 @@
       "source_id": "source_18",
       "source_name": "Dodge — Momentum Index articles",
       "origin_url": "https://www.construction.com/construction-news/",
-      "discovered": "2026-12-03T14:27:53+00:00",
+      "discovered": "2026-12-04T13:33:41+00:00",
       "first_seen": "2026-11-13T18:38:00+00:00"
     },
     {
@@ -1324,7 +1424,7 @@
       "source_id": "source_18",
       "source_name": "Dodge — Momentum Index articles",
       "origin_url": "https://www.construction.com/construction-news/",
-      "discovered": "2026-12-03T14:27:53+00:00",
+      "discovered": "2026-12-04T13:33:41+00:00",
       "first_seen": "2026-11-13T18:38:00+00:00"
     },
     {
@@ -1334,7 +1434,7 @@
       "source_id": "source_18",
       "source_name": "Dodge — Momentum Index articles",
       "origin_url": "https://www.construction.com/construction-news/",
-      "discovered": "2026-12-03T14:27:53+00:00",
+      "discovered": "2026-12-04T13:33:41+00:00",
       "first_seen": "2026-11-13T18:38:00+00:00"
     },
     {
@@ -1344,7 +1444,7 @@
       "source_id": "source_18",
       "source_name": "Dodge — Momentum Index articles",
       "origin_url": "https://www.construction.com/construction-news/",
-      "discovered": "2026-12-03T14:27:53+00:00",
+      "discovered": "2026-12-04T13:33:41+00:00",
       "first_seen": "2026-11-13T18:38:00+00:00"
     },
     {
@@ -1354,7 +1454,7 @@
       "source_id": "source_18",
       "source_name": "Dodge — Momentum Index articles",
       "origin_url": "https://www.construction.com/construction-news/",
-      "discovered": "2026-12-03T14:27:53+00:00",
+      "discovered": "2026-12-04T13:33:41+00:00",
       "first_seen": "2026-11-13T18:38:00+00:00"
     },
     {
@@ -1364,7 +1464,7 @@
       "source_id": "source_18",
       "source_name": "Dodge — Momentum Index articles",
       "origin_url": "https://www.construction.com/construction-news/",
-      "discovered": "2026-12-03T14:27:53+00:00",
+      "discovered": "2026-12-04T13:33:41+00:00",
       "first_seen": "2026-11-13T18:38:00+00:00"
     },
     {
@@ -1374,7 +1474,7 @@
       "source_id": "source_18",
       "source_name": "Dodge — Momentum Index articles",
       "origin_url": "https://www.construction.com/construction-news/",
-      "discovered": "2026-12-03T14:27:53+00:00",
+      "discovered": "2026-12-04T13:33:41+00:00",
       "first_seen": "2026-11-13T18:38:00+00:00"
     },
     {
@@ -1384,7 +1484,7 @@
       "source_id": "source_18",
       "source_name": "Dodge — Momentum Index articles",
       "origin_url": "https://www.construction.com/construction-news/",
-      "discovered": "2026-12-03T14:27:53+00:00",
+      "discovered": "2026-12-04T13:33:41+00:00",
       "first_seen": "2026-11-13T18:38:00+00:00"
     },
     {
@@ -1404,7 +1504,7 @@
       "source_id": "source_04",
       "source_name": "Construction Analytics — Ed Zarenski",
       "origin_url": "https://edzarenski.com/",
-      "discovered": "2026-12-03T14:27:52+00:00",
+      "discovered": "2026-12-04T13:33:39+00:00",
       "first_seen": "2026-11-13T18:38:00+00:00"
     },
     {
@@ -1414,7 +1514,7 @@
       "source_id": "source_04",
       "source_name": "Construction Analytics — Ed Zarenski",
       "origin_url": "https://edzarenski.com/",
-      "discovered": "2026-12-03T14:27:52+00:00",
+      "discovered": "2026-12-04T13:33:39+00:00",
       "first_seen": "2026-11-13T18:38:00+00:00"
     },
     {
@@ -1424,7 +1524,7 @@
       "source_id": "source_04",
       "source_name": "Construction Analytics — Ed Zarenski",
       "origin_url": "https://edzarenski.com/",
-      "discovered": "2026-12-03T14:27:52+00:00",
+      "discovered": "2026-12-04T13:33:39+00:00",
       "first_seen": "2026-11-13T18:38:00+00:00"
     },
     {
@@ -1434,7 +1534,7 @@
       "source_id": "source_04",
       "source_name": "Construction Analytics — Ed Zarenski",
       "origin_url": "https://edzarenski.com/",
-      "discovered": "2026-12-03T14:27:52+00:00",
+      "discovered": "2026-12-04T13:33:39+00:00",
       "first_seen": "2026-11-13T18:38:00+00:00"
     },
     {
@@ -1454,7 +1554,7 @@
       "source_id": "source_04",
       "source_name": "Construction Analytics — Ed Zarenski",
       "origin_url": "https://edzarenski.com/",
-      "discovered": "2026-12-03T14:27:52+00:00",
+      "discovered": "2026-12-04T13:33:39+00:00",
       "first_seen": "2026-11-13T18:38:00+00:00"
     },
     {
@@ -1464,7 +1564,7 @@
       "source_id": "source_04",
       "source_name": "Construction Analytics — Ed Zarenski",
       "origin_url": "https://edzarenski.com/",
-      "discovered": "2026-12-03T14:27:52+00:00",
+      "discovered": "2026-12-04T13:33:39+00:00",
       "first_seen": "2026-11-13T18:38:00+00:00"
     },
     {
@@ -1474,7 +1574,7 @@
       "source_id": "source_04",
       "source_name": "Construction Analytics — Ed Zarenski",
       "origin_url": "https://edzarenski.com/",
-      "discovered": "2026-12-03T14:27:52+00:00",
+      "discovered": "2026-12-04T13:33:39+00:00",
       "first_seen": "2026-11-13T18:38:00+00:00"
     },
     {
@@ -1484,7 +1584,7 @@
       "source_id": "source_04",
       "source_name": "Construction Analytics — Ed Zarenski",
       "origin_url": "https://edzarenski.com/",
-      "discovered": "2026-12-03T14:27:52+00:00",
+      "discovered": "2026-12-04T13:33:39+00:00",
       "first_seen": "2026-11-13T18:38:00+00:00"
     },
     {
@@ -1494,7 +1594,7 @@
       "source_id": "source_04",
       "source_name": "Construction Analytics — Ed Zarenski",
       "origin_url": "https://edzarenski.com/",
-      "discovered": "2026-12-03T14:27:52+00:00",
+      "discovered": "2026-12-04T13:33:39+00:00",
       "first_seen": "2026-11-13T18:38:00+00:00"
     },
     {
@@ -1504,7 +1604,7 @@
       "source_id": "source_04",
       "source_name": "Construction Analytics — Ed Zarenski",
       "origin_url": "https://edzarenski.com/",
-      "discovered": "2026-12-03T14:27:52+00:00",
+      "discovered": "2026-12-04T13:33:39+00:00",
       "first_seen": "2026-11-13T18:38:00+00:00"
     },
     {
@@ -1514,7 +1614,7 @@
       "source_id": "source_04",
       "source_name": "Construction Analytics — Ed Zarenski",
       "origin_url": "https://edzarenski.com/",
-      "discovered": "2026-12-03T14:27:52+00:00",
+      "discovered": "2026-12-04T13:33:39+00:00",
       "first_seen": "2026-11-13T18:38:00+00:00"
     },
     {
@@ -1524,7 +1624,7 @@
       "source_id": "source_04",
       "source_name": "Construction Analytics — Ed Zarenski",
       "origin_url": "https://edzarenski.com/",
-      "discovered": "2026-12-03T14:27:52+00:00",
+      "discovered": "2026-12-04T13:33:39+00:00",
       "first_seen": "2026-11-13T18:38:00+00:00"
     },
     {
@@ -1534,7 +1634,7 @@
       "source_id": "source_04",
       "source_name": "Construction Analytics — Ed Zarenski",
       "origin_url": "https://edzarenski.com/",
-      "discovered": "2026-12-03T14:27:52+00:00",
+      "discovered": "2026-12-04T13:33:39+00:00",
       "first_seen": "2026-11-13T18:38:00+00:00"
     },
     {
@@ -1544,7 +1644,7 @@
       "source_id": "source_04",
       "source_name": "Construction Analytics — Ed Zarenski",
       "origin_url": "https://edzarenski.com/",
-      "discovered": "2026-12-03T14:27:52+00:00",
+      "discovered": "2026-12-04T13:33:39+00:00",
       "first_seen": "2026-11-13T18:38:00+00:00"
     },
     {
@@ -1604,7 +1704,7 @@
       "source_id": "source_05",
       "source_name": "American Institute of Architects — resource center",
       "origin_url": "https://www.aia.org/resource-center",
-      "discovered": "2026-12-03T14:27:52+00:00",
+      "discovered": "2026-12-04T13:33:39+00:00",
       "first_seen": "2026-11-13T18:38:00+00:00"
     },
     {
@@ -1614,7 +1714,7 @@
       "source_id": "source_05",
       "source_name": "American Institute of Architects — resource center",
       "origin_url": "https://www.aia.org/resource-center",
-      "discovered": "2026-12-03T14:27:52+00:00",
+      "discovered": "2026-12-04T13:33:39+00:00",
       "first_seen": "2026-11-13T18:38:00+00:00"
     },
     {
@@ -1624,10 +1724,10 @@
       "source_id": "source_09",
       "source_name": "FMI — construction outlook",
       "origin_url": "https://fmicorp.com/insights/construction-outlook",
-      "discovered": "2026-12-03T14:27:52+00:00",
+      "discovered": "2026-12-04T13:33:40+00:00",
       "first_seen": "2026-11-13T18:38:00+00:00"
     }
   ],
-  "article_count": 146,
+  "article_count": 156,
   "notice": "Automated discovery of publicly accessible report links only. No unverified numerical claims are generated. A source may be blocked, paywalled, incomplete, or delayed. Links are not a licensed data feed."
 }

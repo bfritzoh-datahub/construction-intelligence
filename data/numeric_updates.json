@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-07T13:35:57+00:00",
+  "updated_at": "2026-12-08T13:32:01+00:00",
   "validation_policy": "Strict pattern, unique match, source domain, reporting month, publisher release date, plausible range; otherwise no update",
   "observations": [],
   "audit": [
@@ -38,6 +38,14 @@
     },
     {
       "url": "https://www.construction.com/construction-starts-recede-1-5-in-september/",
+      "status": "review_required",
+      "accepted": 0,
+      "issues": [
+        "not a Dodge DMI/starts release"
+      ]
+    },
+    {
+      "url": "https://www.construction.com/dodge-momentum-index-rebounds-7-in-november",
       "status": "review_required",
       "accepted": 0,
       "issues": [
